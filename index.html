@@ -121,8 +121,21 @@
         </script>
     </head>
     <body class="antialiased bg-black">
+        <div
+            class="hidden portrait:flex items-center justify-center gap-2 bg-white w-screen h-screen flex-col"
+        >
+            <img
+                src="/assets/img/icons/iphone.png"
+                width="100px"
+                alt="iphone"
+                class="w-[20vw]"
+            />
+            <p class="font-poppins text-center text-[3vw]">
+                Rotate your screen<br />to landscape
+            </p>
+        </div>
         <main
-            class="block [container-type:size] overflow-hidden h-[590vw] w-[100vw] select-none relative"
+            class="hidden landscape:block [container-type:size] overflow-hidden h-[590vw] w-[100vw] select-none relative"
         >
             <div
                 class="absolute rounded-full top-[130cqw] -right-[40cqw] w-[80cqw] aspect-square bg-circle blur-[150px]"
@@ -1007,7 +1020,10 @@
                     </div>
                 </div>
                 <div class="flex gap-[2cqw] flex-col font-poppins">
-                    <div class="flex gap-[2cqw] items-center">
+                    <a
+                        href="mailto:galih8.4.2001@gmail.com"
+                        class="group flex gap-[2cqw] items-center"
+                    >
                         <div>
                             <img
                                 src="/assets/img/vector/mail.svg"
@@ -1022,12 +1038,28 @@
                             <p class="font-light text-[.6cqw] tracking-[.2cqw]">
                                 EMAIL
                             </p>
-                            <p class="font-bold text-[1cqw]">
-                                galih8.4.2001@gmail.com
-                            </p>
+                            <div
+                                class="flex items-center gap-0 group-hover:gap-[.5cqw] transition-[gap] duration-300 ease-in-out"
+                            >
+                                <img
+                                    src="/assets/img/vector/arrow.svg"
+                                    alt="Arrow"
+                                    width="50"
+                                    height="50"
+                                    loading="lazy"
+                                    class="brightness-0 invert w-0 overflow-hidden group-hover:w-[1cqw] transition-all duration-300 ease-in-out"
+                                />
+                                <p class="font-bold text-[1cqw]">
+                                    galih8.4.2001@gmail.com
+                                </p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="flex gap-[2cqw] items-center">
+                    </a>
+                    <a
+                        href="https://api.whatsapp.com/send/?phone=+6281905266517&text=Hi%20Galih%2C%20we%20would%20like%20to%20discuss%20a%20work%20opportunity&type=phone_number&app_absent=0"
+                        class="group flex gap-[2cqw] items-center"
+                        target="_blank"
+                    >
                         <div>
                             <img
                                 src="/assets/img/vector/phone.svg"
@@ -1042,12 +1074,28 @@
                             <p class="font-light text-[.6cqw] tracking-[.2cqw]">
                                 WHATSAPP
                             </p>
-                            <p class="font-bold text-[1cqw]">
-                                +62 819-0526-6517
-                            </p>
+                            <div
+                                class="flex items-center gap-0 group-hover:gap-[.5cqw] transition-[gap] duration-300 ease-in-out"
+                            >
+                                <img
+                                    src="/assets/img/vector/arrow.svg"
+                                    alt="Arrow"
+                                    width="50"
+                                    height="50"
+                                    loading="lazy"
+                                    class="brightness-0 invert w-0 overflow-hidden group-hover:w-[1cqw] transition-all duration-300 ease-in-out"
+                                />
+                                <p class="font-bold text-[1cqw]">
+                                    +62 819-0526-6517
+                                </p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="flex gap-[2cqw] items-center">
+                    </a>
+                    <a
+                        href="https://github.com/galihsuks"
+                        class="group flex gap-[2cqw] items-center"
+                        target="_blank"
+                    >
                         <div>
                             <img
                                 src="/assets/img/vector/github.svg"
@@ -1062,10 +1110,26 @@
                             <p class="font-light text-[.6cqw] tracking-[.2cqw]">
                                 GITHUB
                             </p>
-                            <p class="font-bold text-[1cqw]">galihsuks</p>
+                            <div
+                                class="flex items-center gap-0 group-hover:gap-[.5cqw] transition-[gap] duration-300 ease-in-out"
+                            >
+                                <img
+                                    src="/assets/img/vector/arrow.svg"
+                                    alt="Arrow"
+                                    width="50"
+                                    height="50"
+                                    loading="lazy"
+                                    class="brightness-0 invert w-0 overflow-hidden group-hover:w-[1cqw] transition-all duration-300 ease-in-out"
+                                />
+                                <p class="font-bold text-[1cqw]">galihsuks</p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="flex gap-[2cqw] items-center">
+                    </a>
+                    <a
+                        href="https://www.instagram.com/galihsuks_"
+                        class="group flex gap-[2cqw] items-center"
+                        target="_blank"
+                    >
                         <div>
                             <img
                                 src="/assets/img/vector/ig.svg"
@@ -1080,9 +1144,21 @@
                             <p class="font-light text-[.6cqw] tracking-[.2cqw]">
                                 INSTAGRAM
                             </p>
-                            <p class="font-bold text-[1cqw]">galihsuks_</p>
+                            <div
+                                class="flex items-center gap-0 group-hover:gap-[.5cqw] transition-[gap] duration-300 ease-in-out"
+                            >
+                                <img
+                                    src="/assets/img/vector/arrow.svg"
+                                    alt="Arrow"
+                                    width="50"
+                                    height="50"
+                                    loading="lazy"
+                                    class="brightness-0 invert w-0 overflow-hidden group-hover:w-[1cqw] transition-all duration-300 ease-in-out"
+                                />
+                                <p class="font-bold text-[1cqw]">galihsuks_</p>
+                            </div>
                         </div>
-                    </div>
+                    </a>
                 </div>
             </section>
         </main>
